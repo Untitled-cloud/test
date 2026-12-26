@@ -113,9 +113,10 @@ DOMAIN-SUFFIX,playz.mjji.de
 #DOMAIN-SUFFIX,embymv.link
 
 #临境
-DOMAIN-SUFFIX,emby.liminalnet.com
+DOMAIN-SUFFIX,liminalnet.com
 DOMAIN,emby.liminalnet.com
 #DOMAIN,2206.net
+DOMAIN,one.liminalnet.com
 
 #ME
 DOMAIN-SUFFIX,mperformance.mebimmer.de
